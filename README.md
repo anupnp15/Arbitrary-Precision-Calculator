@@ -1,11 +1,5 @@
 <img src="assets/banner.svg" alt="Arbitrary Precision Calculator in C by ANOOP N P, with a doubly linked list of digits" width="100%">
 
-<p align="center">
-<a href="https://github.com/your-username/APC">Source code</a> &bull;
-<a href="#how-to-run">Compile and run</a> &bull;
-<a href="#inside-the-operations">How it works</a> &bull;
-<a href="https://github.com/your-username">Author</a>
-</p>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
